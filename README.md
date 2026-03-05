@@ -1,36 +1,181 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎬 AI Movie Insight
 
-## Getting Started
+AI Movie Insight is a **full-stack web application** that analyzes movie reviews and predicts audience sentiment.
+It allows users to search movies, analyze public opinion, and maintain a personal watchlist with a clean Netflix-style interface.
 
-First, run the development server:
+This project demonstrates **modern web development using Next.js, API routes, and responsive UI design.**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+# 🚀 Live Demo
+
+Once deployed on Vercel:
+
+https://ai-movie-insight.vercel.app
+
+---
+
+# ✨ Features
+
+### 🔍 Movie Search
+
+Search any movie using **movie name or IMDb ID**.
+
+### 📊 Sentiment Analysis
+
+The application analyzes audience reviews and determines whether the sentiment is:
+
+- Positive
+- Negative
+- Mixed
+
+### 🎬 Movie Details
+
+Displays detailed movie information including:
+
+- Poster
+- Release year
+- Plot summary
+- Audience sentiment
+
+### ⭐ Watchlist
+
+Users can save movies to a personal **watchlist** using local storage.
+
+### 🎨 Modern UI
+
+Clean and responsive interface inspired by **Netflix-style layouts**.
+
+### 📱 Responsive Design
+
+Works smoothly across:
+
+- Desktop
+- Tablet
+- Mobile devices
+
+---
+
+# 🛠 Tech Stack
+
+Frontend:
+
+- Next.js 14
+- React
+- Tailwind CSS
+- Framer Motion
+
+Backend:
+
+- Next.js API Routes
+
+APIs:
+
+- OMDb API for movie data
+
+Deployment:
+
+- Vercel
+
+---
+
+# 🏗 Project Structure
+
+```
+ai-movie-insight
+│
+├── app
+│   ├── api
+│   │   ├── movie
+│   │   ├── reviews
+│   │   ├── search
+│   │   └── sentiment
+│   │
+│   ├── page.tsx
+│   └── layout.tsx
+│
+├── public
+│   └── no-poster.png
+│
+├── package.json
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# ⚙️ Installation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Clone the repository:
 
-## Learn More
+```
+git clone https://github.com/amankumargit45/ai-movie-insight.git
+```
 
-To learn more about Next.js, take a look at the following resources:
+Go to project directory:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+cd ai-movie-insight
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Install dependencies:
 
-## Deploy on Vercel
+```
+npm install
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Run the development server:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+npm run dev
+```
+
+Open in browser:
+
+```
+http://localhost:3000
+```
+
+---
+
+# 🌐 Deployment
+
+This project is deployed using **Vercel**.
+
+Steps:
+
+1. Push the project to GitHub
+2. Import the repository into Vercel
+3. Deploy instantly
+
+---
+
+# 🎯 Learning Outcomes
+
+This project helped strengthen skills in:
+
+- Full-stack web development
+- API integration
+- React state management
+- UI/UX design
+- Deployment pipelines
+
+---
+
+# 👨‍💻 Author
+
+Aman Gupta
+
+GitHub:
+https://github.com/amankumargit45
+
+---
+
+# ⭐ Future Improvements
+
+Possible enhancements:
+
+- AI movie recommendations
+- Trending movie section
+- User authentication
+- Movie rating prediction
+- Dark/light mode toggle
